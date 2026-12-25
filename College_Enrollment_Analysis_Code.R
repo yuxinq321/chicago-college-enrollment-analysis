@@ -1,5 +1,4 @@
 #load the dataset 
-setwd("D:/STAT 481")
 dataset <- read.csv("CPS_ES-HS_ProgressReport_2011-2012.csv")
 
 
